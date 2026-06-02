@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&  display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+    <title>IOH </title>
+</head>
+<body class=" w-screen h-screen">
+    <nav class=" fixed flex justify-between w-screen px-5 text-[10px] text-[white] pt-2 items-center">  
+        <h1 class="text-[16px] font-[700]">IOH</h1>
+        <ul class="flex justify-between gap-3 max-[750px]:hidden">
+            <li><a>Courses</a></li>
+            <li><a>Event</a></li>
+            <li><a>Testimonial</a></li>
+            <li><a>Articles</a></li>
+            <li><a>FAQ</a></li>
+        </ul>
+        <div class="flex justify-between items-center gap-6 max-[750px]:hidden ">
+            <ul class="flex justify-between gap-3">
+                <li><a>About</a></li>
+                <li><a>Contact</a></li>
+            </ul>
+            <button class="flex gap-2 items-center bg-[#ffffff59] px-4 py-2  ">
+                <img class="w-[10px] h-[13px]" src="./images/icons8-down-right-24.png" alt="#">
+                Student Login
+            </button>
+        </div>
+
+        <button class="min-[750px]:hidden" onclick="openDrawer()">
+            <svg class="menu" width="22" height="22" viewBox="0 0 48 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M24 32H0V26.6667H24V32ZM48 18.6667H0V13.3333H48V18.6667ZM48 5.33333H24V0H48V5.33333Z" fill="white"></path>
+            </svg>
+        </button>
+    </nav>
+
+    <main class=" flex flex-col max-[670px]:flex-col-reverse pb-8" >
+        <section class="flex flex-col max-[670px]:mx-auto min-[670px]:ml-auto w-[350px] px-8 
+        max-[360px]:w-[300px] pt-15">
+            <div class="flex items-center justify-between border-t border-white/40 py-3">
+                <div>
+                    <p class="text-[10px] text-[#d8d8d8] mb-1">
+                        Course Units
+                    </p>
+
+                    <h1 class="text-white text-[30px] font-medium">
+                        966
+                    </h1>
+                </div>
+                <div class="text-white text-[20px] tracking-[4px]">
+                    ...
+                </div>
+            </div>
+
+            <div class="flex items-center justify-between border-t border-white/40 py-3">
+                <div>
+                    <p class="text-[10px] text-[#d8d8d8] mb-1">
+                        Countries Educated
+                    </p>
+
+                    <h1 class="text-white text-[30px] font-medium">
+                        45
+                    </h1>
+                </div>
+
+                <div class="text-white text-[20px] tracking-[4px]">
+                    ...
+                </div>
+            </div>
+
+            <div class="flex items-center justify-between border-t border-white/40 py-3">
+                <div>
+                    <p class="text-[10px] text-[#d8d8d8] mb-1">
+                        Laboratory Tests
+                    </p>
+
+                    <h1 class="text-white text-[30px] font-medium">
+                        9
+                    </h1>
+                </div> 
+                <div class="text-white text-[20px] tracking-[4px]">
+                    ...
+                </div>
+            </div>
+        </section>
+    
+
+        <section class=" flex max-[670px]:flex-col items-center justify-between px-5 max-[670px]:pt-10 max-[768px]:pt-20 max-[670px]:pt-35 max-[450px]:pt-45 text-[white] 
+        max-[500px]:pl-5">
+            <div class=" flex flex-col items-center">
+                <h1 class="font-[500] text-[35px] w-[350px] max-[670px]:w-[420px] 
+                max-[500px]:w-[380px] max-[450px]:w-[330px] max-[370px]:w-[260px]  leading-10 pb-2">
+                    Global leader in functional medicines and nutrition
+                </h1>
+                <p class="w-[350px] text-[12px] pb-4 max-[500px]:w-[370px] max-[450px]:w-[330px]
+                 max-[370px]:w-[260px]">
+                    The only integrative nutritional therapy certification
+                    combining functional blood work, nutrition and business mentorship.
+                </p>
+            </div>
+
+            <button class=" relative flex flex-col justify-end w-[120px] h-[50px] bg-[#ffffff59]  max-[670px]:pt-5 gap-5 ">
+                <p class="absolute text-[10px] left-2 top-2">learn more</p>
+                <img class="absolute w-[10px] h-[10px] right-2 bottom-2" src="./images/icons8-down-right-24.png" alt="">
+            </button>
+        </section>
+    </main>
+    <!-- ---------------------- DRAWER -------------------------------
+    <div id="drawer" class="fixed flex flex-col transform translate-full transition-transform duration-300 pt-50 items-center bg-white h-screen w-[350px] top-0 right-0 gap-10 min-[750px]:hidden">
+        <span class="absolute text-2xl top-5 right-8">X</span>
+        <ul class="flex flex-col gap-3">
+            <li><a>Courses</a></li>
+            <li><a>Event</a></li>
+            <li><a>Testimonial</a></li>
+            <li><a>Articles</a></li>
+            <li><a>FAQ</a></li>
+        </ul>
+        <div class="flex justify-between items-center gap-6 max-[750px]:hidden ">
+            <ul class="flex justify-between gap-3">
+                <li><a>About</a></li>
+                <li><a>Contact</a></li>
+            </ul>
+            <button class="flex gap-2 items-center border bg-[glass] px-4 py-1">
+                <img class="w-[10px] h-[10px]" src="./images/icons8-down-right-24.png" alt="#">
+                Student Login
+            </button>
+        </div>
+    </div> -->
+
+    <!-- <script>
+        const drawer = document.getElementById('drawer');
+        //const overlay = document.getElementById('overlay');
+
+        function openDrawer() {
+            drawer.classList.remove('translate-x-full');
+            //overlay.classList.remove('hidden');
+        }
+
+        function closeDrawer() {
+            drawer.classList.add('translate-x-full');
+            //overlay.classList.add('hidden');
+        }
+
+        //overlay.addEventListener('click', closeDrawer);
+    </script> -->
+</body> 
+</html>
